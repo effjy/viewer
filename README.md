@@ -1,5 +1,11 @@
 # Viewer: Secure RAM-only Image Viewer
 
+[![Language: C](https://img.shields.io/badge/language-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)](https://www.linux.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Dependencies: X11/libjpeg/libpng](https://img.shields.io/badge/dependencies-X11%20%7C%20libjpeg%20%7C%20libpng-orange.svg)]()
+[![Security: mlock & secure zero](https://img.shields.io/badge/security-mlock%20%26%20secure%20zero-red.svg)]()
+
 **Viewer** is a lightweight, security-focused image viewer for X11 systems. It is specifically designed to handle sensitive images by ensuring that pixel data is locked in physical RAM and securely wiped after use, preventing leaks to persistent storage (swap) or memory forensic artifacts.
 
 ## Features
@@ -75,4 +81,3 @@ To remove the program from your system:
 
 ```bash
 sudo make uninstall
-```
