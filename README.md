@@ -1,10 +1,14 @@
-# Viewer: Secure RAM-only Image Viewer
+<div align="center">
+
+<a href="https://github.com/effjy/viewer/"><img src="titles/viewer-secure-ram-only-image-viewer-title.svg" height="52" alt="Viewer (Secure RAM-only Image Viewer)"></a>
 
 [![Language: C](https://img.shields.io/badge/language-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)](https://www.linux.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Dependencies: X11/libjpeg/libpng](https://img.shields.io/badge/dependencies-X11%20%7C%20libjpeg%20%7C%20libpng-orange.svg)]()
 [![Security: mlock & secure zero](https://img.shields.io/badge/security-mlock%20%26%20secure%20zero-red.svg)]()
+
+</div>
 
 **Viewer** is a lightweight, security-focused image viewer for X11 systems. It is specifically designed to handle sensitive images by ensuring that pixel data is locked in physical RAM and securely wiped after use, preventing leaks to persistent storage (swap) or memory forensic artifacts.
 
